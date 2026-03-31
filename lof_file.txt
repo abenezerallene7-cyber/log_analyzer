@@ -1,0 +1,24 @@
+2024-04-27 08:00:00 INFO System check completed successfully
+2024-04-27 08:05:23 USER Alice attempted login from IP 192.168.0.10
+2024-04-27 08:07:45 WARNING Unauthorized access attempt detected for user root
+2024-04-27 08:10:45 ERROR Failed password for user admin from IP 192.168.0.15
+2024-04-27 08:15:30 ALERT Authentication failure for user guest
+2024-04-27 08:20:10 WARNING Access denied for user test
+2024-04-27 08:22:50 ERROR Invalid user from IP 203.0.113.45
+2024-04-27 08:25:55 WARNING Permission denied for user operator
+2024-04-27 08:30:20 ERROR Login incorrect for user admin from IP 192.168.0.20
+2024-04-27 08:35:40 ALERT Suspicious activity detected: possible exploit attempt
+2024-04-27 08:40:55 ERROR Malicious payload detected in request from IP 198.51.100.7
+2024-04-27 08:45:10 WARNING Timeout during login attempt for user test
+2024-04-27 08:50:25 ERROR Segmentation fault in process 1234
+2024-04-27 08:55:50 ALERT Possible attack detected from IP 203.0.113.50
+2024-04-27 09:00:05 ERROR Failed login for user root from IP 192.168.0.25
+2024-04-27 09:05:15 WARNING Unauthorized access attempt detected for user admin
+2024-04-27 09:10:30 ERROR Access denied during file operation
+2024-04-27 09:15:45 ALERT Multiple failed login attempts detected
+2024-04-27 09:20:00 ERROR Exploit attempt blocked from IP 198.51.100.55
+2024-04-27 09:25:20 WARNING Segmentation fault in process 5678
+2024-04-27 09:30:35 ERROR Malicious activity detected on port 8080
+2024-04-27 09:35:50 ALERT Possible network attack from IP 203.0.113.60
+2024-04-27 08:25:55 WARNING Permission denied for user operator
+2024-04-27 08:25:55 WARNING Permission denied for user operator
